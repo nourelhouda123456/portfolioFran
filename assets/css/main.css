@@ -347,131 +347,141 @@ h6 {
 
 /* Mobile Navigation */
 @media (max-width: 1199px) {
-  .mobile-nav-toggle {
-    color: #ffffff;
-    font-size: 28px;
-    line-height: 0;
-    margin-right: 10px;
-    cursor: pointer;
-    transition: color 0.3s ease;
+  .header .logo {
+    order: 1;
   }
 
-  .navmenu {
+  .header .header-social-links {
+    order: 2;
+    margin-right: 10px;
+  }
+
+  .header .navmenu {
+    order: 3;
     padding: 0;
-    z-index: 9997;
+  }
+
+  .mobile-nav-toggle {
+    color: #ffffff;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .mobile-nav-toggle:hover {
+    background: rgba(102, 126, 234, 0.25);
+    border-color: rgba(102, 126, 234, 0.5);
+    color: #ffffff;
   }
 
   .navmenu ul {
     display: none;
-    list-style: none;
-    position: absolute;
-    inset: 60px 20px 20px 20px;
-    padding: 10px 0;
-    margin: 0;
-    border-radius: 6px;
-    background-color: rgba(10, 10, 26, 0.95);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    box-shadow: none;
-    overflow-y: auto;
-    transition: 0.3s ease;
-    z-index: 9998;
   }
 
-  .navmenu a,
-  .navmenu a:focus {
-    color: var(--nav-dropdown-color);
-    padding: 10px 20px;
-    font-family: var(--nav-font);
-    font-size: 17px;
-    font-weight: 500;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    white-space: nowrap;
-    transition: 0.3s ease;
+  /* When Mobile Menu is Active - Fullscreen Opaque Overlay */
+  body.mobile-nav-active {
+    overflow: hidden !important;
   }
 
-  .navmenu a i,
-  .navmenu a:focus i {
-    font-size: 12px;
-    line-height: 0;
-    margin-left: 5px;
-    width: 30px;
-    height: 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    transition: 0.3s ease;
-    background-color: rgba(102, 126, 234, 0.1);
+  body.mobile-nav-active #header {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    background: #080816 !important; /* 100% Opaque Solid Dark Background */
+    z-index: 999999 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    padding: 20px 16px !important;
+    overflow-y: auto !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow: none !important;
   }
 
-  .navmenu a i:hover,
-  .navmenu a:focus i:hover {
-    background-color: var(--accent-color);
-    color: var(--contrast-color);
+  body.mobile-nav-active #header .container-fluid {
+    width: 100% !important;
+    max-width: 500px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
   }
 
-  .navmenu a:hover,
-  .navmenu .active,
-  .navmenu .active:focus {
-    color: var(--nav-dropdown-hover-color);
+  body.mobile-nav-active .header-social-links {
+    display: none !important;
   }
 
-  .navmenu .active i,
-  .navmenu .active:focus i {
-    background-color: var(--accent-color);
-    color: var(--contrast-color);
-    transform: rotate(180deg);
+  body.mobile-nav-active .mobile-nav-toggle {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-color: rgba(255, 255, 255, 0.2) !important;
+    color: #ffffff !important;
+    border-radius: 50% !important;
   }
 
-  .navmenu .dropdown ul {
-    position: static;
-    display: none;
-    z-index: 99;
-    padding: 10px 0;
-    margin: 10px 20px;
-    background-color: var(--nav-dropdown-background-color);
-    transition: all 0.5s ease-in-out;
+  body.mobile-nav-active .navmenu {
+    width: 100% !important;
+    max-width: 320px !important;
+    margin-top: 50px !important;
+    display: block !important;
   }
 
-  .navmenu .dropdown ul ul {
-    background-color: rgba(255, 255, 255, 0.05);
+  body.mobile-nav-active .navmenu > ul {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 14px !important;
+    width: 100% !important;
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
   }
 
-  .navmenu .dropdown>.dropdown-active {
-    display: block;
-    background-color: rgba(255, 255, 255, 0.03);
+  body.mobile-nav-active .navmenu a,
+  body.mobile-nav-active .navmenu a:focus {
+    color: #cbd5e1 !important;
+    font-family: var(--nav-font) !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    padding: 14px 24px !important;
+    border-radius: 50px !important;
+    background: rgba(255, 255, 255, 0.04) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    transition: all 0.25s ease !important;
+    text-align: center !important;
   }
 
-  .mobile-nav-active {
-    overflow: hidden;
+  body.mobile-nav-active .navmenu a:hover,
+  body.mobile-nav-active .navmenu .active,
+  body.mobile-nav-active .navmenu .active:focus {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: #ffffff !important;
+    border-color: transparent !important;
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.45) !important;
   }
+}
 
-  .mobile-nav-active .mobile-nav-toggle {
-    color: #fff;
-    position: absolute;
-    font-size: 32px;
-    top: 15px;
-    right: 15px;
-    margin-right: 0;
-    z-index: 9999;
-  }
-
-  .mobile-nav-active .navmenu {
-    position: fixed;
-    overflow: hidden;
-    inset: 0;
-    background: rgba(10, 10, 26, 0.8);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    transition: 0.3s ease;
-  }
-
-  .mobile-nav-active .navmenu>ul {
-    display: block;
+@media (max-width: 575px) {
+  .header .header-social-links {
+    display: none !important;
   }
 }
 

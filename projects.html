@@ -3,13 +3,13 @@
 <head>
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <title>Projets - Portfolio de Nour Elhouda Ben Abdallah</title>
-    <meta name="description" content="Portfolio de Nour Elhouda Ben Abdallah - Développeuse Full-Stack & Data Scientist">
+    <title>Projets & Réalisations - Nour Elhouda Ben Abdallah</title>
+    <meta name="description" content="Découvrez une sélection de projets récents en développement Web Full-Stack (Next.js, Angular, React, Spring Boot, Node.js) et Data Science réalisés par Nour Elhouda Ben Abdallah.">
     <link href="assets/img/favicon.png" rel="icon">
     <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
     <link href="https://fonts.googleapis.com" rel="preconnect">
     <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
     <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
     <link href="assets/vendor/aos/aos.css" rel="stylesheet">
@@ -22,105 +22,132 @@
 <header id="header" class="header d-flex align-items-center sticky-top">
     <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
         <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
-            <h1 class="sitename">N.Ben Abdallah</h1>
+            <h1 class="sitename">N.<span class="gradient-text">Ben Abdallah</span></h1>
         </a>
         <nav id="navmenu" class="navmenu">
             <ul>
-                <li><a href="index.html" class="">Accueil</a></li>
-                <li><a href="about-developer.html" class="">À propos</a></li>
-                <li><a href="resume-developer.html" class="">CV</a></li>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about-developer.html">À propos</a></li>
+                <li><a href="resume-developer.html">CV</a></li>
                 <li><a href="projects.html" class="active">Projets</a></li>
             </ul>
             <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
         </nav>
         <div class="header-social-links">
-            <a href="https://github.com/nourelhoudabenabdallah" target="_blank"><i class="bi bi-github"></i></a>
-            <a href="http://linkedin.com/in/nour-elhouda-ben-abdallah-663449235/" target="_blank"><i class="bi bi-linkedin"></i></a>
-            <a href="https://www.instagram.com/nour_elhouda.benabdallah/" target="_blank"><i class="bi bi-instagram"></i></a>
+            <a href="https://github.com/nourelhoudabenabdallah" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
+            <a href="http://linkedin.com/in/nour-elhouda-ben-abdallah-663449235/" target="_blank" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://www.instagram.com/nour_elhouda.benabdallah/" target="_blank" title="Instagram"><i class="bi bi-instagram"></i></a>
         </div>
     </div>
 </header>
 <main class="main">
     <section id="projects" class="projects section">
         <div class="container">
-            <div class="section-title" data-aos="fade-up">
-                <h2>Projets</h2>
-                <p>Une sélection de projets démontrant mes compétences en développement full-stack et data science.</p>
+            <div class="section-title text-center text-lg-start" data-aos="fade-up">
+                <span class="about-intro-badge"><i class="bi bi-grid-3x3-gap"></i> Portefeuille de Réalisations</span>
+                <h2>Projets & Applications Web</h2>
+                <p>Une sélection de projets significatifs illustrant mes compétences en développement Full-Stack, architectures cloud & microservices et traitement de données.</p>
             </div>
 
-            <div class="row g-4">
+            <!-- Grille de cartes de projets -->
+            <div class="row g-4 justify-content-center">
+                
+                <!-- Projet 1: Kanflow -->
                 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
                     <div class="project-card">
                         <div class="project-img-wrapper">
-                            <img src="assets/img/image.png" alt="Kanflow">
-                            <div class="project-overlay"></div>
+                            <span class="project-badge"><i class="bi bi-diagram-3"></i> Microservices</span>
+                            <img src="assets/img/image.png" alt="Kanflow Platform">
                         </div>
                         <div class="project-content">
-                            <h5>Kanflow</h5>
-                            <p>Application web de gestion de projets Kanban avec drag & drop, authentification sécurisée et API REST en architecture microservices.</p>
+                            <h5>Kanflow – Gestion de Projets Kanban</h5>
+                            <p>Plateforme collaborative d'organisation agile et gestion de flux de travaux avec interface glisser-déposer (drag & drop), authentification JWT sécurisée et microservices isolés.</p>
                             <div class="project-tech-tags">
                                 <span class="tech-tag">Angular</span>
                                 <span class="tech-tag">Node.js</span>
                                 <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">Express</span>
                             </div>
                         </div>
                     </div>
                 </div>
 
+                <!-- Projet 2: Gestion États Financiers -->
                 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
                     <div class="project-card">
                         <div class="project-img-wrapper">
-                            <img src="assets/img/image2.png" alt="États Financiers">
-                            <div class="project-overlay"></div>
+                            <span class="project-badge"><i class="bi bi-shield-check"></i> Enterprise App</span>
+                            <img src="assets/img/image2.png" alt="États Financiers Digitalize">
                         </div>
                         <div class="project-content">
-                            <h5>Gestion des États Financiers</h5>
-                            <p>Application web automatisant les déclarations de prix de transfert et générant des fichiers XML conformes.</p>
+                            <h5>Gestion des États Financiers & Prix de Transfert</h5>
+                            <p>Application d'entreprise automatisant les déclarations fiscales et la génération de fichiers XML réglementaires normalisés, développée lors de mon PFE chez Digitalize.</p>
                             <div class="project-tech-tags">
                                 <span class="tech-tag">Angular</span>
                                 <span class="tech-tag">Spring Boot</span>
+                                <span class="tech-tag">Java</span>
                                 <span class="tech-tag">MySQL</span>
                             </div>
                         </div>
                     </div>
                 </div>
 
+                <!-- Projet 3: Gestion des Stocks -->
                 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
                     <div class="project-card">
                         <div class="project-img-wrapper">
-                            <img src="assets/img/image1.png" alt="Gestion des stocks">
-                            <div class="project-overlay"></div>
+                            <span class="project-badge"><i class="bi bi-box-seam"></i> Industrial Web</span>
+                            <img src="assets/img/image1.png" alt="Gestion des Stocks Faurecia">
                         </div>
                         <div class="project-content">
-                            <h5>Gestion des Stocks</h5>
-                            <p>Application web pour la gestion des stocks développée lors d'un stage chez Faurecia.</p>
+                            <h5>Gestion des Stocks Industriels</h5>
+                            <p>Système d'information et suivi en temps réel des mouvements de stocks, conçu lors de mon stage chez Faurecia pour optimiser la logistique interne.</p>
                             <div class="project-tech-tags">
                                 <span class="tech-tag">Angular</span>
                                 <span class="tech-tag">Node.js</span>
                                 <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">REST API</span>
                             </div>
                         </div>
                     </div>
                 </div>
 
+                <!-- Projet 4: HomeCare -->
                 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
                     <div class="project-card">
                         <div class="project-img-wrapper">
-                            <img src="assets/img/image3.png" alt="HomeCare">
-                            <div class="project-overlay"></div>
+                            <span class="project-badge"><i class="bi bi-heart-pulse"></i> HealthTech / Freelance</span>
+                            <img src="assets/img/image3.png" alt="HomeCare Application">
                         </div>
                         <div class="project-content">
-                            <h5>HomeCare</h5>
-                            <p>Application web pour la gestion des services de soins à domicile avec suivi des patients et planification.</p>
+                            <h5>HomeCare – Services de Soins à Domicile</h5>
+                            <p>Application web de mise en relation et de gestion des interventions de soins à domicile avec suivi des rendez-vous et des dossiers médicaux.</p>
                             <div class="project-tech-tags">
                                 <span class="tech-tag">Angular</span>
                                 <span class="tech-tag">Express.js</span>
                                 <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">Node.js</span>
                             </div>
                         </div>
                     </div>
                 </div>
+
             </div>
+
+            <!-- Banner CTA -->
+            <div class="cta-banner" data-aos="zoom-in">
+                <h3>Un projet sur-mesure ou une mission en vue ?</h3>
+                <p>Découvrez l'ensemble de mes réalisations sur GitHub ou échangeons directement sur vos exigences techniques.</p>
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+                    <a href="https://github.com/nourelhoudabenabdallah" target="_blank" class="btn-glow">
+                        <i class="bi bi-github"></i> Mon Repositorium GitHub
+                    </a>
+                    <a href="mailto:nourbenabdallah17@gmail.com" class="btn-glass">
+                        <i class="bi bi-envelope"></i> Me Contacter Directement
+                    </a>
+                </div>
+            </div>
+
         </div>
     </section>
 </main>
@@ -130,10 +157,10 @@
             <p>© 2025 <strong class="px-1 sitename">Nour Elhouda Ben Abdallah</strong> — Tous droits réservés</p>
         </div>
         <div class="social-links d-flex justify-content-center">
-            <a href="https://github.com/nourelhoudabenabdallah" target="_blank"><i class="bi bi-github"></i></a>
-            <a href="http://linkedin.com/in/nour-elhouda-ben-abdallah-663449235/" target="_blank"><i class="bi bi-linkedin"></i></a>
-            <a href="https://www.instagram.com/nour_elhouda.benabdallah/" target="_blank"><i class="bi bi-instagram"></i></a>
-            <a href="mailto:nourbenabdallah17@gmail.com"><i class="bi bi-envelope"></i></a>
+            <a href="https://github.com/nourelhoudabenabdallah" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
+            <a href="http://linkedin.com/in/nour-elhouda-ben-abdallah-663449235/" target="_blank" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://www.instagram.com/nour_elhouda.benabdallah/" target="_blank" title="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="mailto:nourbenabdallah17@gmail.com" title="Email"><i class="bi bi-envelope"></i></a>
         </div>
     </div>
 </footer>
