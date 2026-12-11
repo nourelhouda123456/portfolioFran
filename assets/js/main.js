@@ -358,7 +358,8 @@
     }
     setTimeout(type, 1000);
   }
-  window.addEventListener('load', initTypingEffect);
+  // Typing effect is handled by lang.js (supports FR/EN switching)
+  // window.addEventListener('load', initTypingEffect);
 
   /* ========================================
    * 13. Scroll Reveal (Intersection Observer)

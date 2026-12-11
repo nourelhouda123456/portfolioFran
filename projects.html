@@ -26,10 +26,10 @@
         </a>
         <nav id="navmenu" class="navmenu">
             <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="about-developer.html">À propos</a></li>
-                <li><a href="resume-developer.html">CV</a></li>
-                <li><a href="projects.html" class="active">Projets</a></li>
+                <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+                <li><a href="about-developer.html" data-i18n="nav.about">À propos</a></li>
+                <li><a href="resume-developer.html" data-i18n="nav.cv">CV</a></li>
+                <li><a href="projects.html" class="active" data-i18n="nav.projects">Projets</a></li>
             </ul>
             <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
         </nav>
@@ -37,6 +37,7 @@
             <a href="https://github.com/nourelhoudabenabdallah" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
             <a href="http://linkedin.com/in/nour-elhouda-ben-abdallah-663449235/" target="_blank" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
             <a href="https://www.instagram.com/nour_elhouda.benabdallah/" target="_blank" title="Instagram"><i class="bi bi-instagram"></i></a>
+            <button id="lang-toggle" onclick="applyLang(currentLang==='fr'?'en':'fr')"><i class="bi bi-translate"></i> EN</button>
         </div>
     </div>
 </header>
@@ -44,14 +45,40 @@
     <section id="projects" class="projects section">
         <div class="container">
             <div class="section-title text-center text-lg-start" data-aos="fade-up">
-                <span class="about-intro-badge"><i class="bi bi-grid-3x3-gap"></i> Portefeuille de Réalisations</span>
-                <h2>Projets & Applications Web</h2>
-                <p>Une sélection de projets significatifs illustrant mes compétences en développement Full-Stack, architectures cloud & microservices et traitement de données.</p>
+                <span class="about-intro-badge"><i class="bi bi-grid-3x3-gap"></i> <span data-i18n="proj.badge">Portefeuille de Réalisations</span></span>
+                <h2 data-i18n="proj.title">Projets & Applications Web</h2>
+                <p data-i18n="proj.desc">Une sélection de projets significatifs illustrant mes compétences en développement Full-Stack, architectures cloud & microservices et traitement de données.</p>
             </div>
 
             <!-- Grille de cartes de projets -->
             <div class="row g-4 justify-content-center">
-                
+
+                <!-- Projet Vedette: Mémoire de Recherche — TunEmo -->
+                <div class="col-lg-8 col-md-12" data-aos="fade-up" data-aos-delay="50">
+                    <div class="project-card project-card-featured">
+                        <div class="project-img-wrapper" style="height:280px;">
+                            <span class="project-badge project-badge-featured"><i class="bi bi-mortarboard"></i> Mémoire de Recherche</span>
+                            <img src="assets/img/memoire_demo_accueil.png" alt="TunEmo — Reconnaissance multimodale des émotions">
+                        </div>
+                        <div class="project-content">
+                            <h5 data-i18n="proj.memoire.title">TunEmo — Reconnaissance multimodale des émotions en dialecte tunisien</h5>
+                            <p data-i18n="proj.memoire.desc">Système complet de reconnaissance des émotions combinant texte (DarijaBERT), voix (ensemble de 7 modèles) et visage (ViT/FERPlus) via un alignement contrastif inter-modal atteignant <strong>96,1 % de F1-macro</strong>. Inclut un LLM spécialisé (TunEmo-LLM, QLoRA) pour l'explication des prédictions et un démonstrateur web interactif avec analyse vidéo en temps réel.</p>
+                            <div class="project-tech-tags" style="margin-bottom:14px;">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">PyTorch</span>
+                                <span class="tech-tag">Transformers</span>
+                                <span class="tech-tag">QLoRA</span>
+                                <span class="tech-tag">FastAPI</span>
+                                <span class="tech-tag">OpenCV</span>
+                                <span class="tech-tag">scikit-learn</span>
+                            </div>
+                            <a href="memoire.html" class="btn-glow" style="font-size:12px; padding:10px 24px;">
+                                <i class="bi bi-eye"></i> <span data-i18n="proj.memoire.btn">Voir le projet en détail</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Projet 1: Kanflow -->
                 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
                     <div class="project-card">
@@ -60,8 +87,8 @@
                             <img src="assets/img/image.png" alt="Kanflow Platform">
                         </div>
                         <div class="project-content">
-                            <h5>Kanflow – Gestion de Projets Kanban</h5>
-                            <p>Plateforme collaborative d'organisation agile et gestion de flux de travaux avec interface glisser-déposer (drag & drop), authentification JWT sécurisée et microservices isolés.</p>
+                            <h5 data-i18n="proj.kanflow.title">Kanflow – Gestion de Projets Kanban</h5>
+                            <p data-i18n="proj.kanflow.desc">Plateforme collaborative d'organisation agile et gestion de flux de travaux avec interface glisser-déposer (drag & drop), authentification JWT sécurisée et microservices isolés.</p>
                             <div class="project-tech-tags">
                                 <span class="tech-tag">Angular</span>
                                 <span class="tech-tag">Node.js</span>
@@ -80,8 +107,8 @@
                             <img src="assets/img/image2.png" alt="États Financiers Digitalize">
                         </div>
                         <div class="project-content">
-                            <h5>Gestion des États Financiers & Prix de Transfert</h5>
-                            <p>Application d'entreprise automatisant les déclarations fiscales et la génération de fichiers XML réglementaires normalisés, développée lors de mon PFE chez Digitalize.</p>
+                            <h5 data-i18n="proj.fin.title">Gestion des États Financiers & Prix de Transfert</h5>
+                            <p data-i18n="proj.fin.desc">Application d'entreprise automatisant les déclarations fiscales et la génération de fichiers XML réglementaires normalisés, développée lors de mon PFE chez Digitalize.</p>
                             <div class="project-tech-tags">
                                 <span class="tech-tag">Angular</span>
                                 <span class="tech-tag">Spring Boot</span>
@@ -100,8 +127,8 @@
                             <img src="assets/img/image1.png" alt="Gestion des Stocks Faurecia">
                         </div>
                         <div class="project-content">
-                            <h5>Gestion des Stocks Industriels</h5>
-                            <p>Système d'information et suivi en temps réel des mouvements de stocks, conçu lors de mon stage chez Faurecia pour optimiser la logistique interne.</p>
+                            <h5 data-i18n="proj.stock.title">Gestion des Stocks Industriels</h5>
+                            <p data-i18n="proj.stock.desc">Système d'information et suivi en temps réel des mouvements de stocks, conçu lors de mon stage chez Faurecia pour optimiser la logistique interne.</p>
                             <div class="project-tech-tags">
                                 <span class="tech-tag">Angular</span>
                                 <span class="tech-tag">Node.js</span>
@@ -120,8 +147,8 @@
                             <img src="assets/img/image3.png" alt="HomeCare Application">
                         </div>
                         <div class="project-content">
-                            <h5>HomeCare – Services de Soins à Domicile</h5>
-                            <p>Application web de mise en relation et de gestion des interventions de soins à domicile avec suivi des rendez-vous et des dossiers médicaux.</p>
+                            <h5 data-i18n="proj.home.title">HomeCare – Services de Soins à Domicile</h5>
+                            <p data-i18n="proj.home.desc">Application web de mise en relation et de gestion des interventions de soins à domicile avec suivi des rendez-vous et des dossiers médicaux.</p>
                             <div class="project-tech-tags">
                                 <span class="tech-tag">Angular</span>
                                 <span class="tech-tag">Express.js</span>
@@ -136,14 +163,14 @@
 
             <!-- Banner CTA -->
             <div class="cta-banner" data-aos="zoom-in">
-                <h3>Un projet sur-mesure ou une mission en vue ?</h3>
-                <p>Découvrez l'ensemble de mes réalisations sur GitHub ou échangeons directement sur vos exigences techniques.</p>
+                <h3 data-i18n="proj.cta.title">Un projet sur-mesure ou une mission en vue ?</h3>
+                <p data-i18n="proj.cta.desc">Découvrez l'ensemble de mes réalisations sur GitHub ou échangeons directement sur vos exigences techniques.</p>
                 <div class="d-flex justify-content-center gap-3 flex-wrap">
                     <a href="https://github.com/nourelhoudabenabdallah" target="_blank" class="btn-glow">
-                        <i class="bi bi-github"></i> Mon Repositorium GitHub
+                        <i class="bi bi-github"></i> <span data-i18n="proj.cta.btn1">Mon Repositorium GitHub</span>
                     </a>
                     <a href="mailto:nourbenabdallah17@gmail.com" class="btn-glass">
-                        <i class="bi bi-envelope"></i> Me Contacter Directement
+                        <i class="bi bi-envelope"></i> <span data-i18n="proj.cta.btn2">Me Contacter Directement</span>
                     </a>
                 </div>
             </div>
@@ -154,7 +181,7 @@
 <footer id="footer" class="footer">
     <div class="container">
         <div class="copyright text-center">
-            <p>© 2025 <strong class="px-1 sitename">Nour Elhouda Ben Abdallah</strong> — Tous droits réservés</p>
+            <p>© 2025 <strong class="px-1 sitename">Nour Elhouda Ben Abdallah</strong> — <span data-i18n="footer.copy">Tous droits réservés</span></p>
         </div>
         <div class="social-links d-flex justify-content-center">
             <a href="https://github.com/nourelhoudabenabdallah" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
@@ -176,5 +203,6 @@
 <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
 <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/lang.js"></script>
 </body>
 </html>

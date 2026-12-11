@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>TunEmo — Mémoire de Recherche - Nour Elhouda Ben Abdallah</title>
+    <meta name="description" content="Reconnaissance des émotions en dialecte tunisien par apprentissage multimodal — système atteignant 96,1 % de F1-macro par fusion sur embeddings alignés.">
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/css/main.css" rel="stylesheet">
+    <link href="assets/css/portfolio.css" rel="stylesheet">
+    <style>
+        .memoire-hero {
+            background: radial-gradient(ellipse at 30% 20%, rgba(102,126,234,0.15) 0%, transparent 60%),
+                        radial-gradient(ellipse at 70% 80%, rgba(168,85,247,0.1) 0%, transparent 60%),
+                        #090918;
+            padding: 100px 0 60px;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+        .memoire-hero h1 {
+            font-size: 42px;
+            font-weight: 800;
+            color: #fff;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .memoire-hero .subtitle {
+            font-size: 17px;
+            color: #94a3b8;
+            line-height: 1.7;
+            max-width: 700px;
+        }
+        .memoire-hero .meta-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .meta-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 600;
+            background: rgba(129,140,248,0.1);
+            color: #a5b4fc;
+            border: 1px solid rgba(129,140,248,0.2);
+        }
+        .meta-badge i { font-size: 14px; }
+        .meta-badge-accent {
+            background: linear-gradient(135deg, rgba(102,126,234,0.2), rgba(168,85,247,0.2));
+            border-color: rgba(168,85,247,0.4);
+            color: #c084fc;
+        }
+
+        .metric-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 16px;
+            margin: 40px 0;
+        }
+        .metric-card {
+            background: rgba(18,18,42,0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.07);
+            border-radius: 16px;
+            padding: 22px 18px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .metric-card:hover {
+            border-color: rgba(129,140,248,0.35);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+        }
+        .metric-value {
+            font-size: 32px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .metric-label {
+            font-size: 12px;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-top: 4px;
+        }
+
+        .demo-section {
+            padding: 70px 0;
+            background: #0a0a1a;
+        }
+        .demo-section:nth-child(even) {
+            background: #090918;
+        }
+
+        .screenshot-card {
+            background: rgba(18,18,42,0.5);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+        .screenshot-card:hover {
+            border-color: rgba(122,143,255,0.35);
+            transform: translateY(-6px);
+            box-shadow: 0 20px 45px rgba(0,0,0,0.4), 0 0 25px rgba(102,126,234,0.12);
+        }
+        .screenshot-card img {
+            width: 100%;
+            display: block;
+        }
+        .screenshot-card .caption {
+            padding: 20px 24px;
+        }
+        .screenshot-card .caption h4 {
+            font-size: 17px;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 6px;
+        }
+        .screenshot-card .caption p {
+            font-size: 13.5px;
+            color: #94a3b8;
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        .arch-section {
+            padding: 70px 0;
+            background: #090918;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+        .arch-img-wrapper {
+            background: rgba(255,255,255,0.97);
+            border-radius: 16px;
+            padding: 20px;
+            border: 1px solid rgba(255,255,255,0.1);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        .arch-img-wrapper img {
+            width: 100%;
+            display: block;
+            border-radius: 8px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #818cf8;
+            font-weight: 500;
+            font-size: 14px;
+            text-decoration: none;
+            transition: all 0.25s ease;
+            margin-bottom: 20px;
+        }
+        .back-link:hover {
+            color: #c084fc;
+            transform: translateX(-4px);
+        }
+
+        @media (max-width: 767px) {
+            .memoire-hero h1 { font-size: 28px; }
+            .memoire-hero { padding: 80px 0 40px; }
+            .metric-row { grid-template-columns: repeat(2, 1fr); }
+            .metric-value { font-size: 26px; }
+        }
+    </style>
+</head>
+<body class="projects-page">
+<header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+            <h1 class="sitename">N.<span class="gradient-text">Ben Abdallah</span></h1>
+        </a>
+        <nav id="navmenu" class="navmenu">
+            <ul>
+                <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+                <li><a href="about-developer.html" data-i18n="nav.about">A propos</a></li>
+                <li><a href="resume-developer.html" data-i18n="nav.cv">CV</a></li>
+                <li><a href="projects.html" class="active" data-i18n="nav.projects">Projets</a></li>
+            </ul>
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+        <div class="header-social-links">
+            <a href="https://github.com/nourelhoudabenabdallah" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
+            <a href="http://linkedin.com/in/nour-elhouda-ben-abdallah-663449235/" target="_blank" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://www.instagram.com/nour_elhouda.benabdallah/" target="_blank" title="Instagram"><i class="bi bi-instagram"></i></a>
+            <button id="lang-toggle" onclick="applyLang(currentLang==='fr'?'en':'fr')"><i class="bi bi-translate"></i> EN</button>
+        </div>
+    </div>
+</header>
+
+<main class="main">
+    <!-- Hero -->
+    <section class="memoire-hero">
+        <div class="container">
+            <a href="projects.html" class="back-link"><i class="bi bi-arrow-left"></i> Retour aux projets</a>
+            <h1>TunEmo<br><span class="gradient-text">Reconnaissance multimodale des emotions</span></h1>
+            <p class="subtitle">
+                Systeme de reconnaissance des emotions en dialecte tunisien combinant trois modalites (texte, voix, visage)
+                a partir de corpus heterogenes non apparies, avec alignement contrastif inter-modal
+                et un LLM specialise pour l'explication des predictions.
+            </p>
+            <div class="meta-badges">
+                <span class="meta-badge"><i class="bi bi-mortarboard"></i> Memoire de Master D3S</span>
+                <span class="meta-badge"><i class="bi bi-building"></i> ISTIC — Universite de Carthage</span>
+                <span class="meta-badge"><i class="bi bi-calendar3"></i> 2024 — 2025</span>
+                <span class="meta-badge meta-badge-accent"><i class="bi bi-trophy"></i> 96,1 % F1-macro</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Metriques -->
+    <section style="padding:50px 0; background:#0a0a1a;">
+        <div class="container">
+            <div class="metric-row">
+                <div class="metric-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="metric-value">96,1%</div>
+                    <div class="metric-label">F1-macro Fusion</div>
+                </div>
+                <div class="metric-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="metric-value">81,7%</div>
+                    <div class="metric-label">F1 Texte (DarijaBERT)</div>
+                </div>
+                <div class="metric-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="metric-value">70,5%</div>
+                    <div class="metric-label">F1 Voix (Ensemble)</div>
+                </div>
+                <div class="metric-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="metric-value">80,5%</div>
+                    <div class="metric-label">F1 Visage (ViT)</div>
+                </div>
+                <div class="metric-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="metric-value">3</div>
+                    <div class="metric-label">Modalites Fusionnees</div>
+                </div>
+                <div class="metric-card" data-aos="fade-up" data-aos-delay="350">
+                    <div class="metric-value">6</div>
+                    <div class="metric-label">Classes d'Emotions</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture -->
+    <section class="arch-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span class="about-intro-badge"><i class="bi bi-diagram-3"></i> Architecture</span>
+                <h2>Pipeline multimodal complet</h2>
+                <p>Trois sources independantes encodees par modalite, alignees dans un espace latent partage par apprentissage contrastif supervise, puis fusionnees pour la prediction finale.</p>
+            </div>
+            <div class="arch-img-wrapper" data-aos="zoom-in">
+                <img src="assets/img/memoire_architecture.png" alt="Architecture du systeme TunEmo" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Stack technique -->
+    <section style="padding:60px 0; background:#0a0a1a; border-top:1px solid rgba(255,255,255,0.05);">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span class="about-intro-badge"><i class="bi bi-tools"></i> Stack Technique</span>
+                <h2>Technologies utilisees</h2>
+            </div>
+            <div class="skills-grid" data-aos="fade-up" data-aos-delay="100">
+                <div class="skill-card">
+                    <div class="skill-card-top">
+                        <div class="skill-icon"><i class="bi bi-chat-left-text"></i></div>
+                        <h5>Texte</h5>
+                    </div>
+                    <p>DarijaBERT fine-tune sur 4 826 phrases en dialecte tunisien (arabe, arabizi, mixte). Selection par robustesse aux ecritures.</p>
+                    <div class="skill-card-tags">
+                        <span class="skill-card-tag">Transformers</span>
+                        <span class="skill-card-tag">DarijaBERT</span>
+                        <span class="skill-card-tag">HuggingFace</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card-top">
+                        <div class="skill-icon"><i class="bi bi-mic"></i></div>
+                        <h5>Voix</h5>
+                    </div>
+                    <p>Ensemble de 7 backbones (eGeMAPS, MFCC, emotion2vec, WavLM, Wav2Vec2) sur 631 clips audio. +12 pts vs meilleur modele isole.</p>
+                    <div class="skill-card-tags">
+                        <span class="skill-card-tag">PyTorch</span>
+                        <span class="skill-card-tag">librosa</span>
+                        <span class="skill-card-tag">openSMILE</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card-top">
+                        <div class="skill-icon"><i class="bi bi-eye"></i></div>
+                        <h5>Visage</h5>
+                    </div>
+                    <p>Vision Transformer (ViT) pre-entraine ImageNet, evalue sur FER-2013 reetiquete FERPlus (33 272 images, 10 annotateurs).</p>
+                    <div class="skill-card-tags">
+                        <span class="skill-card-tag">ViT</span>
+                        <span class="skill-card-tag">OpenCV</span>
+                        <span class="skill-card-tag">FERPlus</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card-top">
+                        <div class="skill-icon"><i class="bi bi-link-45deg"></i></div>
+                        <h5>Fusion & Alignement</h5>
+                    </div>
+                    <p>Alignement contrastif supervise inter-modal construisant un espace partage, puis fusion sur embeddings alignes (96,1 % F1-macro).</p>
+                    <div class="skill-card-tags">
+                        <span class="skill-card-tag">Contrastive Learning</span>
+                        <span class="skill-card-tag">scikit-learn</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card-top">
+                        <div class="skill-icon"><i class="bi bi-robot"></i></div>
+                        <h5>TunEmo-LLM</h5>
+                    </div>
+                    <p>LLM (Qwen 2.5-1.5B) fine-tune par QLoRA sur 4 Go VRAM. Multiplie par 5,2 les performances de classification et par 18,9 les appels d'outils.</p>
+                    <div class="skill-card-tags">
+                        <span class="skill-card-tag">QLoRA</span>
+                        <span class="skill-card-tag">Ollama</span>
+                        <span class="skill-card-tag">GGUF</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-card-top">
+                        <div class="skill-icon"><i class="bi bi-globe"></i></div>
+                        <h5>Demonstrateur Web</h5>
+                    </div>
+                    <p>Interface web interactive permettant l'analyse en temps reel de texte, audio, image et video avec pipeline de traitement complet.</p>
+                    <div class="skill-card-tags">
+                        <span class="skill-card-tag">FastAPI</span>
+                        <span class="skill-card-tag">HTML/CSS/JS</span>
+                        <span class="skill-card-tag">Whisper</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Espace partage t-SNE -->
+    <section style="padding:60px 0; background:#090918; border-top:1px solid rgba(255,255,255,0.05);">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span class="about-intro-badge"><i class="bi bi-scatter-chart"></i> Alignement Contrastif</span>
+                <h2>Espace emotionnel partage</h2>
+                <p>Visualisation t-SNE de l'espace latent apres alignement contrastif : les trois modalites (cercles = texte, triangles = audio, carres = visage) se regroupent par emotion, demontrant que l'alignement fonctionne malgre l'absence de donnees appariees.</p>
+            </div>
+            <div class="arch-img-wrapper" data-aos="zoom-in" style="max-width:800px; margin:0 auto;">
+                <img src="assets/img/memoire_tsne.png" alt="t-SNE de l'espace partage apres alignement contrastif" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Captures d'ecran du demonstrateur -->
+    <section class="demo-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span class="about-intro-badge"><i class="bi bi-window-desktop"></i> Demonstrateur Web</span>
+                <h2>Captures d'ecran de l'application</h2>
+                <p>Interface web interactive developpee avec FastAPI pour tester le systeme en conditions reelles.</p>
+            </div>
+            <div class="row g-4">
+                <!-- Screenshot 1: Demo principale -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <a href="assets/img/memoire_demo_accueil.png" class="glightbox" data-gallery="demo-gallery">
+                        <div class="screenshot-card">
+                            <img src="assets/img/memoire_demo_accueil.png" alt="Page d'accueil — analyse multimodale" loading="lazy">
+                            <div class="caption">
+                                <h4><i class="bi bi-1-circle text-primary me-2"></i>Analyse multimodale interactive</h4>
+                                <p>Saisie de texte en dialecte tunisien, import audio et image. Le systeme predit l'emotion par modalite puis fusionne les decisions via embeddings alignes.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <!-- Screenshot 2: Analyse video -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <a href="assets/img/memoire_demo_video.png" class="glightbox" data-gallery="demo-gallery">
+                        <div class="screenshot-card">
+                            <img src="assets/img/memoire_demo_video.png" alt="Analyse video en temps reel" loading="lazy">
+                            <div class="caption">
+                                <h4><i class="bi bi-2-circle text-primary me-2"></i>Analyse video en temps reel</h4>
+                                <p>Pipeline complet : extraction audio, detection de visages, transcription Whisper, prediction par modalite et fusion. Video annotee avec emotions incrustees.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <!-- Screenshot 3: Agent TunEmo-LLM -->
+                <div class="col-lg-12" data-aos="fade-up" data-aos-delay="300">
+                    <a href="assets/img/memoire_demo_agent.png" class="glightbox" data-gallery="demo-gallery">
+                        <div class="screenshot-card">
+                            <img src="assets/img/memoire_demo_agent.png" alt="Agent TunEmo-LLM" loading="lazy">
+                            <div class="caption">
+                                <h4><i class="bi bi-3-circle text-primary me-2"></i>Agent TunEmo-LLM — Explication par IA</h4>
+                                <p>LLM specialise (Qwen 2.5-1.5B fine-tune QLoRA) qui classe l'emotion d'un texte tunisien et justifie sa decision en langage naturel. Servi localement via Ollama.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="padding:60px 0; background:#0a0a1a;">
+        <div class="container">
+            <div class="cta-banner" data-aos="zoom-in">
+                <h3>Envie d'en savoir plus ?</h3>
+                <p>Consultez le code source sur GitHub ou contactez-moi pour discuter de ce projet de recherche en detail.</p>
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+                    <a href="https://github.com/nourelhoudabenabdallah" target="_blank" class="btn-glow">
+                        <i class="bi bi-github"></i> Code Source
+                    </a>
+                    <a href="mailto:nourbenabdallah17@gmail.com" class="btn-glass">
+                        <i class="bi bi-envelope"></i> Me Contacter
+                    </a>
+                    <a href="projects.html" class="btn-glass">
+                        <i class="bi bi-arrow-left"></i> Tous les Projets
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer id="footer" class="footer">
+    <div class="container">
+        <div class="copyright text-center">
+            <p>&copy; 2025 <strong class="px-1 sitename">Nour Elhouda Ben Abdallah</strong> — <span data-i18n="footer.copy">Tous droits reserves</span></p>
+        </div>
+        <div class="social-links d-flex justify-content-center">
+            <a href="https://github.com/nourelhoudabenabdallah" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
+            <a href="http://linkedin.com/in/nour-elhouda-ben-abdallah-663449235/" target="_blank" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://www.instagram.com/nour_elhouda.benabdallah/" target="_blank" title="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="mailto:nourbenabdallah17@gmail.com" title="Email"><i class="bi bi-envelope"></i></a>
+        </div>
+    </div>
+</footer>
+<a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<div id="preloader"></div>
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/php-email-form/validate.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+<script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+<script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/lang.js"></script>
+</body>
+</html>

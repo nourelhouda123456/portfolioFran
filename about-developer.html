@@ -26,10 +26,10 @@
         </a>
         <nav id="navmenu" class="navmenu">
             <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="about-developer.html" class="active">À propos</a></li>
-                <li><a href="resume-developer.html">CV</a></li>
-                <li><a href="projects.html">Projets</a></li>
+                <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+                <li><a href="about-developer.html" class="active" data-i18n="nav.about">À propos</a></li>
+                <li><a href="resume-developer.html" data-i18n="nav.cv">CV</a></li>
+                <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
             </ul>
             <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
         </nav>
@@ -37,6 +37,7 @@
             <a href="https://github.com/nourelhoudabenabdallah" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
             <a href="http://linkedin.com/in/nour-elhouda-ben-abdallah-663449235/" target="_blank" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
             <a href="https://www.instagram.com/nour_elhouda.benabdallah/" target="_blank" title="Instagram"><i class="bi bi-instagram"></i></a>
+            <button id="lang-toggle" onclick="applyLang(currentLang==='fr'?'en':'fr')"><i class="bi bi-translate"></i> EN</button>
         </div>
     </div>
 </header>
@@ -59,31 +60,31 @@
 
                 <div class="col-lg-7">
                     <div class="about-info">
-                        <span class="about-intro-badge"><i class="bi bi-person-badge"></i> Mon Profil & Vision</span>
+                        <span class="about-intro-badge"><i class="bi bi-person-badge"></i> <span data-i18n="about.badge">Mon Profil & Vision</span></span>
                         <div class="section-title mb-3">
-                            <h2>Développeuse Full-Stack & Data Scientist</h2>
+                            <h2 data-i18n="about.title">Développeuse Full-Stack & Data Scientist</h2>
                         </div>
 
-                        <p class="about-lead-text">
+                        <p class="about-lead-text" data-i18n="about.lead">
                             Ingénieure passionnée par la création de solutions web intelligentes, modernes et à forte valeur ajoutée.
                         </p>
 
-                        <p class="about-paragraph">
+                        <p class="about-paragraph" data-i18n="about.paragraph">
                             Forte d'expériences pratiques au sein d'entreprises innovantes (notamment <strong>Next Consult</strong> et <strong>Faurecia</strong>) et de projets R&D avancés, je conçois des applications web complètes — du design de l'architecture frontend réactive jusqu'aux API backend sécurisées et aux modèles d'IA.
                         </p>
 
                         <div class="about-highlights">
                             <div class="highlight-item">
                                 <i class="bi bi-check-circle-fill"></i>
-                                <span>Développement d'interfaces performantes avec <strong>Next.js</strong>, <strong>React</strong> et <strong>Angular</strong>.</span>
+                                <span data-i18n="about.h1">Développement d'interfaces performantes avec <strong>Next.js</strong>, <strong>React</strong> et <strong>Angular</strong>.</span>
                             </div>
                             <div class="highlight-item">
                                 <i class="bi bi-check-circle-fill"></i>
-                                <span>Architectures microservices, backend <strong>Node.js</strong> & <strong>Spring Boot</strong> et bases de données SQL/NoSQL.</span>
+                                <span data-i18n="about.h2">Architectures microservices, backend <strong>Node.js</strong> & <strong>Spring Boot</strong> et bases de données SQL/NoSQL.</span>
                             </div>
                             <div class="highlight-item">
                                 <i class="bi bi-check-circle-fill"></i>
-                                <span>Intégration de briques IA avancées (Computer Vision, NLP, LLM, RAG) et optimisation de modèles Machine Learning.</span>
+                                <span data-i18n="about.h3">Intégration de briques IA avancées (Computer Vision, NLP, LLM, RAG) et optimisation de modèles Machine Learning.</span>
                             </div>
                         </div>
 
@@ -115,18 +116,18 @@
     <section id="skills" class="skills section pt-0">
         <div class="container">
             <div class="section-title text-center text-lg-start" data-aos="fade-up">
-                <span class="about-intro-badge"><i class="bi bi-cpu"></i> Expertise Technique</span>
-                <h2>Compétences & Domaines d'Action</h2>
-                <p>Une couverture complète du cycle de développement de produits logiciels et d'intelligence artificielle.</p>
+                <span class="about-intro-badge"><i class="bi bi-cpu"></i> <span data-i18n="about.skills.badge">Expertise Technique</span></span>
+                <h2 data-i18n="about.skills.title">Compétences & Domaines d'Action</h2>
+                <p data-i18n="about.skills.desc">Une couverture complète du cycle de développement de produits logiciels et d'intelligence artificielle.</p>
             </div>
 
             <div class="skills-grid" data-aos="fade-up" data-aos-delay="100">
                 <div class="skill-card">
                     <div class="skill-card-top">
                         <div class="skill-icon"><i class="bi bi-window"></i></div>
-                        <h5>Front-End Moderne</h5>
+                        <h5 data-i18n="about.sk.frontend">Front-End Moderne</h5>
                     </div>
-                    <p>Conception d'interfaces réactives, SSR/SSG, systèmes de design et optimisation d'expérience utilisateur.</p>
+                    <p data-i18n="about.sk.frontend.d">Conception d'interfaces réactives, SSR/SSG, systèmes de design et optimisation d'expérience utilisateur.</p>
                     <div class="skill-card-tags">
                         <span class="skill-card-tag">Next.js</span>
                         <span class="skill-card-tag">React</span>
@@ -139,9 +140,9 @@
                 <div class="skill-card">
                     <div class="skill-card-top">
                         <div class="skill-icon"><i class="bi bi-server"></i></div>
-                        <h5>Back-End & Microservices</h5>
+                        <h5 data-i18n="about.sk.backend">Back-End & Microservices</h5>
                     </div>
-                    <p>Développement d'APIs REST scalables, sécurité des données, authentification JWT et services distribues.</p>
+                    <p data-i18n="about.sk.backend.d">Développement d'APIs REST scalables, sécurité des données, authentification JWT et services distribues.</p>
                     <div class="skill-card-tags">
                         <span class="skill-card-tag">Node.js</span>
                         <span class="skill-card-tag">Express.js</span>
@@ -154,9 +155,9 @@
                 <div class="skill-card">
                     <div class="skill-card-top">
                         <div class="skill-icon"><i class="bi bi-robot"></i></div>
-                        <h5>IA & Data Science</h5>
+                        <h5 data-i18n="about.sk.ai">IA & Data Science</h5>
                     </div>
-                    <p>Modélisation prédictive, vision par ordinateur, traitement du langage naturel et architectures d'IA générative.</p>
+                    <p data-i18n="about.sk.ai.d">Modélisation prédictive, vision par ordinateur, traitement du langage naturel et architectures d'IA générative.</p>
                     <div class="skill-card-tags">
                         <span class="skill-card-tag">Python</span>
                         <span class="skill-card-tag">TensorFlow</span>
@@ -169,9 +170,9 @@
                 <div class="skill-card">
                     <div class="skill-card-top">
                         <div class="skill-icon"><i class="bi bi-database"></i></div>
-                        <h5>Bases de Données</h5>
+                        <h5 data-i18n="about.sk.db">Bases de Données</h5>
                     </div>
-                    <p>Modélisation relationnelle et NoSQL, requêtes complexes, optimisation et sécurité des données.</p>
+                    <p data-i18n="about.sk.db.d">Modélisation relationnelle et NoSQL, requêtes complexes, optimisation et sécurité des données.</p>
                     <div class="skill-card-tags">
                         <span class="skill-card-tag">SQL</span>
                         <span class="skill-card-tag">PostgreSQL</span>
@@ -183,9 +184,9 @@
                 <div class="skill-card">
                     <div class="skill-card-top">
                         <div class="skill-icon"><i class="bi bi-diagram-3"></i></div>
-                        <h5>DevOps & Architecture</h5>
+                        <h5 data-i18n="about.sk.devops">DevOps & Architecture</h5>
                     </div>
-                    <p>Conteneurisation, gestion de version collaborative, observabilité et bonnes pratiques de déploiement.</p>
+                    <p data-i18n="about.sk.devops.d">Conteneurisation, gestion de version collaborative, observabilité et bonnes pratiques de déploiement.</p>
                     <div class="skill-card-tags">
                         <span class="skill-card-tag">Git / GitHub</span>
                         <span class="skill-card-tag">Docker</span>
@@ -197,9 +198,9 @@
                 <div class="skill-card">
                     <div class="skill-card-top">
                         <div class="skill-icon"><i class="bi bi-people"></i></div>
-                        <h5>Méthodologies Agile</h5>
+                        <h5 data-i18n="about.sk.agile">Méthodologies Agile</h5>
                     </div>
-                    <p>Planification produit, travail en équipe multidisciplinaire, sprints Scrum et documentation technique.</p>
+                    <p data-i18n="about.sk.agile.d">Planification produit, travail en équipe multidisciplinaire, sprints Scrum et documentation technique.</p>
                     <div class="skill-card-tags">
                         <span class="skill-card-tag">Scrum</span>
                         <span class="skill-card-tag">Agile</span>
@@ -211,14 +212,14 @@
 
             <!-- Banner CTA -->
             <div class="cta-banner" data-aos="zoom-in">
-                <h3>Une idée de projet ou une opportunité à discuter ?</h3>
-                <p>N'hésitez pas à me contacter pour échanger sur vos besoins techniques ou découvrir mon travail en détail.</p>
+                <h3 data-i18n="about.cta.title">Une idée de projet ou une opportunité à discuter ?</h3>
+                <p data-i18n="about.cta.desc">N'hésitez pas à me contacter pour échanger sur vos besoins techniques ou découvrir mon travail en détail.</p>
                 <div class="d-flex justify-content-center gap-3 flex-wrap">
                     <a href="mailto:nourbenabdallah17@gmail.com" class="btn-glow">
-                        <i class="bi bi-envelope"></i> Envoyer un Message
+                        <i class="bi bi-envelope"></i> <span data-i18n="about.cta.btn1">Envoyer un Message</span>
                     </a>
                     <a href="resume-developer.html" class="btn-glass">
-                        <i class="bi bi-file-earmark-person"></i> Consulter mon CV Complet
+                        <i class="bi bi-file-earmark-person"></i> <span data-i18n="about.cta.btn2">Consulter mon CV Complet</span>
                     </a>
                 </div>
             </div>
@@ -228,7 +229,7 @@
 <footer id="footer" class="footer">
     <div class="container">
         <div class="copyright text-center">
-            <p>© 2025 <strong class="px-1 sitename">Nour Elhouda Ben Abdallah</strong> — Tous droits réservés</p>
+            <p>© 2025 <strong class="px-1 sitename">Nour Elhouda Ben Abdallah</strong> — <span data-i18n="footer.copy">Tous droits réservés</span></p>
         </div>
         <div class="social-links d-flex justify-content-center">
             <a href="https://github.com/nourelhoudabenabdallah" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
@@ -250,5 +251,6 @@
 <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
 <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/lang.js"></script>
 </body>
 </html>

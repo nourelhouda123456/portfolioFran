@@ -26,10 +26,10 @@
         </a>
         <nav id="navmenu" class="navmenu">
             <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="about-developer.html">À propos</a></li>
-                <li><a href="resume-developer.html" class="active">CV</a></li>
-                <li><a href="projects.html">Projets</a></li>
+                <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+                <li><a href="about-developer.html" data-i18n="nav.about">À propos</a></li>
+                <li><a href="resume-developer.html" class="active" data-i18n="nav.cv">CV</a></li>
+                <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
             </ul>
             <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
         </nav>
@@ -37,6 +37,7 @@
             <a href="https://github.com/nourelhoudabenabdallah" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
             <a href="http://linkedin.com/in/nour-elhouda-ben-abdallah-663449235/" target="_blank" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
             <a href="https://www.instagram.com/nour_elhouda.benabdallah/" target="_blank" title="Instagram"><i class="bi bi-instagram"></i></a>
+            <button id="lang-toggle" onclick="applyLang(currentLang==='fr'?'en':'fr')"><i class="bi bi-translate"></i> EN</button>
         </div>
     </div>
 </header>
@@ -44,22 +45,22 @@
     <section id="resume" class="resume section">
         <div class="container">
             <div class="section-title text-center text-lg-start" data-aos="fade-up">
-                <span class="about-intro-badge"><i class="bi bi-file-earmark-person"></i> Mon Parcours</span>
-                <h2>Curriculum Vitae</h2>
-                <p>Développeuse Full-Stack & Data Scientist passionnée par les architectures logicielles modernes et les solutions intelligentes.</p>
+                <span class="about-intro-badge"><i class="bi bi-file-earmark-person"></i> <span data-i18n="cv.badge">Mon Parcours</span></span>
+                <h2 data-i18n="cv.title">Curriculum Vitae</h2>
+                <p data-i18n="cv.desc">Développeuse Full-Stack & Data Scientist passionnée par les architectures logicielles modernes et les solutions intelligentes.</p>
             </div>
 
             <!-- Top Download/Action Buttons -->
             <div class="d-flex flex-wrap gap-3 mb-5 align-items-center justify-content-between" data-aos="fade-up" data-aos-delay="50">
                 <div class="d-flex align-items-center gap-2">
-                    <span class="status-badge mb-0"><span class="status-dot"></span> Profil Actif & Qualifié</span>
+                    <span class="status-badge mb-0"><span class="status-dot"></span> <span data-i18n="cv.status">Profil Actif & Qualifié</span></span>
                 </div>
                 <div class="d-flex gap-2">
                     <a href="http://linkedin.com/in/nour-elhouda-ben-abdallah-663449235/" target="_blank" class="btn-glass">
-                        <i class="bi bi-linkedin"></i> Profil LinkedIn
+                        <i class="bi bi-linkedin"></i> <span data-i18n="cv.linkedin">Profil LinkedIn</span>
                     </a>
                     <a href="mailto:nourbenabdallah17@gmail.com" class="btn-glow">
-                        <i class="bi bi-envelope-paper"></i> Me Contacter
+                        <i class="bi bi-envelope-paper"></i> <span data-i18n="cv.contact">Me Contacter</span>
                     </a>
                 </div>
             </div>
@@ -67,21 +68,21 @@
             <div class="row g-5">
                 <!-- Colonne Gauche: Expériences & Formation -->
                 <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-                    <h3 class="timeline-section-title"><i class="bi bi-briefcase"></i> Expérience Professionnelle</h3>
+                    <h3 class="timeline-section-title"><i class="bi bi-briefcase"></i> <span data-i18n="cv.exp">Expérience Professionnelle</span></h3>
                     <div class="resume-timeline">
 
                         <!-- Expérience NEXT -->
                         <div class="resume-card">
                             <div class="resume-card-header">
-                                <h4>Développeuse Full-Stack & Solutions Web</h4>
-                                <span class="date-badge">Fév 2026 – Aout 2026</span>
+                                <h4 data-i18n="cv.exp1.title">Développeuse Full-Stack & Solutions Web</h4>
+                                <span class="date-badge" data-i18n="cv.exp1.date">Fév 2026 – Aout 2026</span>
                             </div>
-                            <span class="company-sub"><i class="bi bi-building"></i> Next Consult — Tunisie</span>
-                            <p>Participation au développement et à la maintenance d'applications web d'entreprise modernes, intégrant des standards élevés d'ergonomie et de performance.</p>
+                            <span class="company-sub"><i class="bi bi-building"></i> <span data-i18n="cv.exp1.company">Next Consult — Tunisie</span></span>
+                            <p data-i18n="cv.exp1.desc">Participation au développement et à la maintenance d'applications web d'entreprise modernes, intégrant des standards élevés d'ergonomie et de performance.</p>
                             <ul>
-                                <li>Conception et intégration d'interfaces web dynamiques et responsives avec <strong>Next.js</strong> et <strong>React</strong>.</li>
-                                <li>Développement de fonctionnalités backend, gestion d'APIs REST et échanges de données sécurisés avec <strong>Node.js</strong>.</li>
-                                <li>Collaboration sur l'architecture logicielle, optimisation du code et mise en conformité des flux utilisateurs.</li>
+                                <li data-i18n="cv.exp1.li1">Conception et intégration d'interfaces web dynamiques et responsives avec <strong>Next.js</strong> et <strong>React</strong>.</li>
+                                <li data-i18n="cv.exp1.li2">Développement de fonctionnalités backend, gestion d'APIs REST et échanges de données sécurisés avec <strong>Node.js</strong>.</li>
+                                <li data-i18n="cv.exp1.li3">Collaboration sur l'architecture logicielle, optimisation du code et mise en conformité des flux utilisateurs.</li>
                             </ul>
                             <div class="skill-tags">
                                 <span class="skill-tag skill-tag-featured"><i class="bi bi-stars me-1"></i> Next.js</span>
@@ -96,14 +97,14 @@
                         <!-- Expérience Kanflow -->
                         <div class="resume-card">
                             <div class="resume-card-header">
-                                <h4>Projet Kanflow – Freelance</h4>
-                                <span class="date-badge">Déc 2025 – Mars 2026</span>
+                                <h4 data-i18n="cv.exp2.title">Projet Kanflow – Freelance</h4>
+                                <span class="date-badge" data-i18n="cv.exp2.date">Déc 2025 – Mars 2026</span>
                             </div>
-                            <span class="company-sub"><i class="bi bi-laptop"></i> Projet Indépendant</span>
-                            <p>Conception et développement complet d'une plateforme collaborative de gestion de projets de type Kanban avec tableau dynamique (drag & drop).</p>
+                            <span class="company-sub"><i class="bi bi-laptop"></i> <span data-i18n="cv.exp2.company">Projet Indépendant</span></span>
+                            <p data-i18n="cv.exp2.desc">Conception et développement complet d'une plateforme collaborative de gestion de projets de type Kanban avec tableau dynamique (drag & drop).</p>
                             <ul>
-                                <li>Architecture en microservices avec communication fluide via API REST.</li>
-                                <li>Authentification sécurisée (JWT) et gestion centralisée des tâches.</li>
+                                <li data-i18n="cv.exp2.li1">Architecture en microservices avec communication fluide via API REST.</li>
+                                <li data-i18n="cv.exp2.li2">Authentification sécurisée (JWT) et gestion centralisée des tâches.</li>
                             </ul>
                             <div class="skill-tags">
                                 <span class="skill-tag">Angular</span>
@@ -116,14 +117,14 @@
                         <!-- Expérience PFE Digitalize -->
                         <div class="resume-card">
                             <div class="resume-card-header">
-                                <h4>PFE – Application États Financiers</h4>
-                                <span class="date-badge">Fév 2024 – Mai 2024</span>
+                                <h4 data-i18n="cv.exp3.title">PFE – Application États Financiers</h4>
+                                <span class="date-badge" data-i18n="cv.exp3.date">Fév 2024 – Mai 2024</span>
                             </div>
-                            <span class="company-sub"><i class="bi bi-building-check"></i> Digitalize — Tunisie</span>
-                            <p>Automatisation de la gestion des déclarations de prix de transfert et génération automatisée de fichiers XML normalisés.</p>
+                            <span class="company-sub"><i class="bi bi-building-check"></i> <span data-i18n="cv.exp3.company">Digitalize — Tunisie</span></span>
+                            <p data-i18n="cv.exp3.desc">Automatisation de la gestion des déclarations de prix de transfert et génération automatisée de fichiers XML normalisés.</p>
                             <ul>
-                                <li>Développement d'un backend robuste en Spring Boot et frontend en Angular.</li>
-                                <li>Gestion de base de données relationnelle sécurisée sous MySQL.</li>
+                                <li data-i18n="cv.exp3.li1">Développement d'un backend robuste en Spring Boot et frontend en Angular.</li>
+                                <li data-i18n="cv.exp3.li2">Gestion de base de données relationnelle sécurisée sous MySQL.</li>
                             </ul>
                             <div class="skill-tags">
                                 <span class="skill-tag">Angular</span>
@@ -136,11 +137,11 @@
                         <!-- Stage Faurecia -->
                         <div class="resume-card">
                             <div class="resume-card-header">
-                                <h4>Stage d'été – Gestion des Stocks</h4>
-                                <span class="date-badge">Juil 2023 – Août 2023</span>
+                                <h4 data-i18n="cv.exp4.title">Stage d'été – Gestion des Stocks</h4>
+                                <span class="date-badge" data-i18n="cv.exp4.date">Juil 2023 – Août 2023</span>
                             </div>
-                            <span class="company-sub"><i class="bi bi-building"></i> Faurecia — Tunisie</span>
-                            <p>Conception et mise en œuvre d'une application interne d'optimisation et suivi en temps réel des stocks industriels.</p>
+                            <span class="company-sub"><i class="bi bi-building"></i> <span data-i18n="cv.exp4.company">Faurecia — Tunisie</span></span>
+                            <p data-i18n="cv.exp4.desc">Conception et mise en œuvre d'une application interne d'optimisation et suivi en temps réel des stocks industriels.</p>
                             <div class="skill-tags">
                                 <span class="skill-tag">Angular</span>
                                 <span class="skill-tag">Node.js</span>
@@ -150,34 +151,34 @@
 
                     </div>
 
-                    <h3 class="timeline-section-title mt-5"><i class="bi bi-mortarboard"></i> Formation Académique</h3>
+                    <h3 class="timeline-section-title mt-5"><i class="bi bi-mortarboard"></i> <span data-i18n="cv.edu">Formation Académique</span></h3>
                     <div class="resume-timeline">
 
                         <div class="resume-card">
                             <div class="resume-card-header">
-                                <h4>Master Informatique et Systèmes de Communication</h4>
+                                <h4 data-i18n="cv.edu1.title">Master Informatique et Systèmes de Communication</h4>
                                 <span class="date-badge">2024 – 2025</span>
                             </div>
                             <span class="company-sub"><i class="bi bi-geo-alt"></i> ISTIC, Tunisie</span>
-                            <p><strong>Spécialité :</strong> Data Science et Services Intelligents (D3S). Approfondissement en Machine Learning, Deep Learning, Vision par ordinateur et traitement du langage naturel (NLP).</p>
+                            <p data-i18n="cv.edu1.desc"><strong>Spécialité :</strong> Data Science et Services Intelligents (D3S). Approfondissement en Machine Learning, Deep Learning, Vision par ordinateur et traitement du langage naturel (NLP).</p>
                         </div>
 
                         <div class="resume-card">
                             <div class="resume-card-header">
-                                <h4>Licence en Informatique</h4>
+                                <h4 data-i18n="cv.edu2.title">Licence en Informatique</h4>
                                 <span class="date-badge">2021 – 2024</span>
                             </div>
                             <span class="company-sub"><i class="bi bi-geo-alt"></i> ISTIC, Tunisie</span>
-                            <p><strong>Spécialité :</strong> Génie Logiciel et Systèmes d'Information. Maîtrise des algorithmes, de la POO, des architectures logicielles et de l'ingénierie web.</p>
+                            <p data-i18n="cv.edu2.desc"><strong>Spécialité :</strong> Génie Logiciel et Systèmes d'Information. Maîtrise des algorithmes, de la POO, des architectures logicielles et de l'ingénierie web.</p>
                         </div>
 
                         <div class="resume-card">
                             <div class="resume-card-header">
-                                <h4>Baccalauréat Scientifique</h4>
+                                <h4 data-i18n="cv.edu3.title">Baccalauréat Scientifique</h4>
                                 <span class="date-badge">2020 – 2021</span>
                             </div>
                             <span class="company-sub"><i class="bi bi-geo-alt"></i> El Haouaria, Nabeul</span>
-                            <p>Section Sciences Expérimentales.</p>
+                            <p data-i18n="cv.edu3.desc">Section Sciences Expérimentales.</p>
                         </div>
 
                     </div>
@@ -185,15 +186,15 @@
 
                 <!-- Colonne Droite: Projets & Compétences -->
                 <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-                    <h3 class="timeline-section-title"><i class="bi bi-code-slash"></i> Projets R&D & Freelance</h3>
+                    <h3 class="timeline-section-title"><i class="bi bi-code-slash"></i> <span data-i18n="cv.proj.title">Projets R&D & Freelance</span></h3>
                     <div class="resume-timeline">
 
                         <div class="resume-card">
                             <div class="resume-card-header">
-                                <h4>Application HomeCare – Freelance</h4>
-                                <span class="date-badge">Projet Freelance</span>
+                                <h4 data-i18n="cv.proj1.title">Application HomeCare – Freelance</h4>
+                                <span class="date-badge" data-i18n="cv.proj1.date">Projet Freelance</span>
                             </div>
-                            <p>Solution complète de coordination et gestion de soins médicaux et paramédicaux à domicile avec espace praticiens et patients.</p>
+                            <p data-i18n="cv.proj1.desc">Solution complète de coordination et gestion de soins médicaux et paramédicaux à domicile avec espace praticiens et patients.</p>
                             <div class="skill-tags">
                                 <span class="skill-tag">Angular</span>
                                 <span class="skill-tag">Express.js</span>
@@ -203,10 +204,10 @@
 
                         <div class="resume-card">
                             <div class="resume-card-header">
-                                <h4>Recherche IA : Détection des maladies des plantes</h4>
-                                <span class="date-badge">IA & Vision</span>
+                                <h4 data-i18n="cv.proj2.title">Recherche IA : Détection des maladies des plantes</h4>
+                                <span class="date-badge" data-i18n="cv.proj2.date">IA & Vision</span>
                             </div>
-                            <p>Étude comparative rigoureuse entre Support Vector Machines (SVM) et Réseaux de Neurones Convolutifs (CNN) pour le diagnostic automatisé sur feuilles de cultures.</p>
+                            <p data-i18n="cv.proj2.desc">Étude comparative rigoureuse entre Support Vector Machines (SVM) et Réseaux de Neurones Convolutifs (CNN) pour le diagnostic automatisé sur feuilles de cultures.</p>
                             <div class="skill-tags">
                                 <span class="skill-tag">Python</span>
                                 <span class="skill-tag">TensorFlow</span>
@@ -217,10 +218,10 @@
 
                         <div class="resume-card">
                             <div class="resume-card-header">
-                                <h4>Détection de Conduite Dangereuse en Flux Vidéo</h4>
+                                <h4 data-i18n="cv.proj3.title">Détection de Conduite Dangereuse en Flux Vidéo</h4>
                                 <span class="date-badge">Computer Vision</span>
                             </div>
-                            <p>Extraction temporelle et analyse spatio-temporelle à partir de flux vidéo routiers pour anticiper les comportements à risque au volant.</p>
+                            <p data-i18n="cv.proj3.desc">Extraction temporelle et analyse spatio-temporelle à partir de flux vidéo routiers pour anticiper les comportements à risque au volant.</p>
                             <div class="skill-tags">
                                 <span class="skill-tag">Python</span>
                                 <span class="skill-tag">OpenCV</span>
@@ -231,10 +232,10 @@
 
                         <div class="resume-card">
                             <div class="resume-card-header">
-                                <h4>Cybersécurité & IA : Data Poisoning sur Ladder Network</h4>
-                                <span class="date-badge">IA & Sécurité</span>
+                                <h4 data-i18n="cv.proj4.title">Cybersécurité & IA : Data Poisoning sur Ladder Network</h4>
+                                <span class="date-badge" data-i18n="cv.proj4.date">IA & Sécurité</span>
                             </div>
-                            <p>Évaluation de la robustesse d'un modèle semi-supervisé Ladder Network face aux attaques de corruption de données d'apprentissage sur le dataset MNIST.</p>
+                            <p data-i18n="cv.proj4.desc">Évaluation de la robustesse d'un modèle semi-supervisé Ladder Network face aux attaques de corruption de données d'apprentissage sur le dataset MNIST.</p>
                             <div class="skill-tags">
                                 <span class="skill-tag">Python</span>
                                 <span class="skill-tag">TensorFlow/Keras</span>
@@ -246,7 +247,7 @@
 
                     <!-- Compétences Clés -->
                     <div class="resume-card mt-4">
-                        <h4 class="mb-3"><i class="bi bi-tools text-primary me-2"></i> Stack Technologique Complète</h4>
+                        <h4 class="mb-3"><i class="bi bi-tools text-primary me-2"></i> <span data-i18n="cv.stack">Stack Technologique Complète</span></h4>
                         <div class="skill-tags">
                             <span class="skill-tag skill-tag-featured">Next.js</span>
                             <span class="skill-tag skill-tag-featured">React</span>
@@ -269,7 +270,7 @@
                             <span class="skill-tag">MySQL</span>
                             <span class="skill-tag">Docker</span>
                             <span class="skill-tag">Git</span>
-                            <span class="skill-tag">Méthodes Agile / Scrum</span>
+                            <span class="skill-tag" data-i18n="cv.agile">Méthodes Agile / Scrum</span>
                         </div>
                     </div>
 
@@ -277,22 +278,22 @@
                     <div class="row g-3 mt-1">
                         <div class="col-md-6">
                             <div class="resume-card h-100 mb-0">
-                                <h4><i class="bi bi-award text-warning me-2"></i> Certifications</h4>
+                                <h4><i class="bi bi-award text-warning me-2"></i> <span data-i18n="cv.certs">Certifications</span></h4>
                                 <ul class="mt-2 mb-0">
-                                    <li><strong>EF SET 2025</strong> — Certificat d'anglais standardisé</li>
-                                    <li><strong>Big Data Engineer</strong> — IBM (Déc 2023)</li>
-                                    <li><strong>Innovation Camp</strong> — INJAZ Tunisie (Oct 2022)</li>
+                                    <li data-i18n="cv.cert1"><strong>EF SET 2025</strong> — Certificat d'anglais standardisé</li>
+                                    <li data-i18n="cv.cert2"><strong>Big Data Engineer</strong> — IBM (Déc 2023)</li>
+                                    <li data-i18n="cv.cert3"><strong>Innovation Camp</strong> — INJAZ Tunisie (Oct 2022)</li>
                                 </ul>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="resume-card h-100 mb-0">
-                                <h4><i class="bi bi-translate text-info me-2"></i> Langues</h4>
+                                <h4><i class="bi bi-translate text-info me-2"></i> <span data-i18n="cv.languages">Langues</span></h4>
                                 <ul class="mt-2 mb-0">
-                                    <li><strong>Arabe</strong> — Langue maternelle</li>
-                                    <li><strong>Français</strong> — Bilingue / Courant</li>
-                                    <li><strong>Anglais</strong> — Courant (Professionnel)</li>
-                                    <li><strong>Italien</strong> — Intermédiaire</li>
+                                    <li data-i18n="cv.lang1"><strong>Arabe</strong> — Langue maternelle</li>
+                                    <li data-i18n="cv.lang2"><strong>Français</strong> — Bilingue / Courant</li>
+                                    <li data-i18n="cv.lang3"><strong>Anglais</strong> — Courant (Professionnel)</li>
+                                    <li data-i18n="cv.lang4"><strong>Italien</strong> — Intermédiaire</li>
                                 </ul>
                             </div>
                         </div>
@@ -303,14 +304,14 @@
 
             <!-- Bannière d'action finale -->
             <div class="cta-banner" data-aos="zoom-in">
-                <h3>Intéressé(e) par mon profil pour vos projets ?</h3>
-                <p>Je suis ouverte aux opportunités professionnelles, collaborations innovantes et missions stimulantes en développement Full-Stack ou en Intelligence Artificielle.</p>
+                <h3 data-i18n="cv.cta.title">Intéressé(e) par mon profil pour vos projets ?</h3>
+                <p data-i18n="cv.cta.desc">Je suis ouverte aux opportunités professionnelles, collaborations innovantes et missions stimulantes en développement Full-Stack ou en Intelligence Artificielle.</p>
                 <div class="d-flex justify-content-center gap-3 flex-wrap">
                     <a href="mailto:nourbenabdallah17@gmail.com" class="btn-glow">
-                        <i class="bi bi-envelope"></i> Contactez-moi par Email
+                        <i class="bi bi-envelope"></i> <span data-i18n="cv.cta.btn1">Contactez-moi par Email</span>
                     </a>
                     <a href="projects.html" class="btn-glass">
-                        <i class="bi bi-grid"></i> Découvrir mes réalisations
+                        <i class="bi bi-grid"></i> <span data-i18n="cv.cta.btn2">Découvrir mes réalisations</span>
                     </a>
                 </div>
             </div>
@@ -321,7 +322,7 @@
 <footer id="footer" class="footer">
     <div class="container">
         <div class="copyright text-center">
-            <p>© 2025 <strong class="px-1 sitename">Nour Elhouda Ben Abdallah</strong> — Tous droits réservés</p>
+            <p>© 2025 <strong class="px-1 sitename">Nour Elhouda Ben Abdallah</strong> — <span data-i18n="footer.copy">Tous droits réservés</span></p>
         </div>
         <div class="social-links d-flex justify-content-center">
             <a href="https://github.com/nourelhoudabenabdallah" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
@@ -343,5 +344,6 @@
 <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
 <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
 <script src="assets/js/main.js"></script>
+<script src="assets/js/lang.js"></script>
 </body>
 </html>
